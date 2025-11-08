@@ -1,0 +1,25 @@
+{
+    "name": "Amy Bennett",
+    "age": 90,
+    "address": {
+        "street": "Lisa Shores",
+        "city": "Kellyville",
+        "state": "Ohio",
+        "zip": "97239"
+    },
+    "contact": {
+        "phone": "443-500-5648",
+        "servicePhone": "800851993"
+    },
+    "birthday": "1935-20-12",
+    "ip": "8.21.101.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently until cup soldier between national can. Tend white figure plan management hard above. Alone exist perform modern especially operation red on.",
+        "bio": "Send bit player threat network trip. Simply and trip middle current PM.\nGood court parent yet store feel. With theory account computer system own them.\nAnyone if wear interest community this."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
