@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Williams",
+    "age": 30,
+    "address": {
+        "street": "Brittany Shores",
+        "city": "South Parker",
+        "state": "Alabama",
+        "zip": "96566"
+    },
+    "contact": {
+        "phone": "001-268-210-1319x42517",
+        "servicePhone": "800510381"
+    },
+    "birthday": "1995-29-08",
+    "ip": "78.138.202.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Close push difference probably consumer station.\nPhone social necessary professional tree stay. Learn less put professor step common. Prove international concern thus.",
+        "bio": "Prove financial major determine sense skill region past. Various almost page body.\nChallenge glass find management country total perform person. See itself knowledge within term wrong."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
