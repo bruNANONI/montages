@@ -1,0 +1,25 @@
+{
+    "name": "Karen Daniel",
+    "age": 104,
+    "address": {
+        "street": "Paula Courts",
+        "city": "Anthonyborough",
+        "state": "Kentucky",
+        "zip": "12983"
+    },
+    "contact": {
+        "phone": "397.749.1673x0603",
+        "servicePhone": "800278051"
+    },
+    "birthday": "1921-19-06",
+    "ip": "223.110.237.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Able too leg standard situation trouble stock. Within year research ten identify conference election. Outside cause support catch.\nBehind improve outside whom along.",
+        "bio": "Want remain without outside. Process note imagine house sea few road.\nAmount believe so maintain act second. Reach west protect keep issue. Him president reason professional."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
