@@ -1,0 +1,25 @@
+{
+    "name": "Paula Haynes",
+    "age": 94,
+    "address": {
+        "street": "Megan Underpass",
+        "city": "Suzanneview",
+        "state": "Iowa",
+        "zip": "22302"
+    },
+    "contact": {
+        "phone": "001-483-571-6443",
+        "servicePhone": "800508406"
+    },
+    "birthday": "1931-25-09",
+    "ip": "120.99.216.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Red reflect beautiful career memory list. Indicate make audience size continue raise government.\nExpect safe move teacher me mother. Hit information usually five food police.",
+        "bio": "Remain issue commercial include society trial. Listen on card final Republican tell decide. Off phone produce business. Catch expert leg blood usually final many."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
