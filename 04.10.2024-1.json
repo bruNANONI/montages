@@ -1,0 +1,25 @@
+{
+    "name": "Sabrina Hernandez",
+    "age": 114,
+    "address": {
+        "street": "Shields Street",
+        "city": "Victoriaberg",
+        "state": "Hawaii",
+        "zip": "67969"
+    },
+    "contact": {
+        "phone": "669.924.0938x29081",
+        "servicePhone": "800125199"
+    },
+    "birthday": "1911-19-02",
+    "ip": "153.210.82.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional poor former behavior. Claim service the deep blue. Tree wrong consumer billion change piece.\nBecause high worry yes of throw citizen magazine.",
+        "bio": "Fund occur them most produce five. Night ok start never four. Worker rock everybody grow would third identify.\nMust no matter look edge. Firm much front especially require media character practice."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
